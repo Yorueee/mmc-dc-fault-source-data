@@ -1,0 +1,25 @@
+parameter,value,unit,definition
+DC nominal terminal-to-terminal voltage,320.0,kV,Measured across the two DC terminals
+AC line-to-line RMS voltage,166.0,kV,Not phase peak
+AC frequency,50.0,Hz,
+Rated active power,320.0,MW,Original manuscript rating
+Active-power reference,300.0,MW,Actual root-level reference
+Submodules per arm,100.0,,
+Capacitance per submodule,5.0,mF,Actual Half-Bridge MMC block parameter
+Initial cell voltage,3.2,kV,
+Arm inductance,60.0,mH,
+Arm resistance,1.0,ohm,
+DC smoothing inductance per pole,100.0,mH,Both pole branches are present
+Lumped positive-line resistance,1.0,ohm,100 km equivalent
+Lumped positive-line inductance,82.0,mH,100 km equivalent
+Fault resistance,0.1,ohm,Model fault-to-return branch
+Filter time constant,100.0,us,Added virtual-impedance paths
+Control period,30.0,us,Unchanged in finer-grid check
+Power-stage sample time,10.0,us,5 us in finer-grid check
+Common current-sum feedback coefficient Lv,0.2,H,
+Canonical common-mode virtual inductance,0.4,H,Twice Lv under the half-sum convention
+Original differential resistance,0.3,ohm,Retained as original-data check
+Selected differential resistance,30.0,ohm,"New disclosed parameter setting, not the original setting"
+Common-path enable delay,0.5,ms,Relative to fault
+Differential-path enable delay,3.0,ms,Relative to fault
+Breaker command delay,6.0,ms,Current zero occurs later

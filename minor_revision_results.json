@@ -1,0 +1,129 @@
+{
+  "current_metrics": [
+    {
+      "case": "Proposed_R30",
+      "dc_peak_kA": 6.87878943530943,
+      "arm_peak_kA": 3.54378122040794,
+      "ac_peak_kA": 3.0072239955188502,
+      "arm_peak_time_ms": 5.999999999999783,
+      "worst_arm": "IpA",
+      "kcl_max_error_A": 1.8842911231331527e-08
+    },
+    {
+      "case": "VRFCL_matched_integer",
+      "dc_peak_kA": 6.861359818910859,
+      "arm_peak_kA": 3.67759340136516,
+      "ac_peak_kA": 2.36985759388932,
+      "arm_peak_time_ms": 6.009999999999849,
+      "worst_arm": "IpA",
+      "kcl_max_error_A": 1.8830178305506706e-08
+    },
+    {
+      "case": "Proposed_R30_fine",
+      "dc_peak_kA": 6.91767803003681,
+      "arm_peak_kA": 3.56306042624863,
+      "ac_peak_kA": 3.03288284720242,
+      "arm_peak_time_ms": 5.999999999999783,
+      "worst_arm": "IpA",
+      "kcl_max_error_A": 2.673004928510636e-08
+    },
+    {
+      "case": "VRFCL_matched_integer_fine",
+      "dc_peak_kA": 6.86731351066246,
+      "arm_peak_kA": 3.68129183358811,
+      "ac_peak_kA": 2.3707508726770303,
+      "arm_peak_time_ms": 6.005000000000038,
+      "worst_arm": "IpA",
+      "kcl_max_error_A": 2.675028554222081e-08
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "resolution": "original",
+      "arm_reduction_percent": 3.6385800808634183,
+      "dc_peak_difference_percent_proposed_denominator": 0.25338203127868075
+    },
+    {
+      "resolution": "finer",
+      "arm_reduction_percent": 3.21168254743448,
+      "dc_peak_difference_percent_proposed_denominator": 0.7280552687717649
+    }
+  ],
+  "stress": [
+    {
+      "case": "Unlimited",
+      "cap_min_pu": 0.3658276209519125,
+      "cap_min_time_ms": 88.92999999999995,
+      "cap_min_arm": "nB",
+      "cap_max_pu": 1.590946475205603,
+      "cap_max_time_ms": 52.71999999999988,
+      "cap_max_arm": "nB",
+      "out_of_range_request_arm_time_percent": 8.545454545453259,
+      "request_window_ms": [
+        0.5,
+        6
+      ],
+      "weighting": "left-held request weighted by native sample interval; denominator six arms times 5.5 ms"
+    },
+    {
+      "case": "CM_only",
+      "cap_min_pu": 0.37253735380459063,
+      "cap_min_time_ms": 88.87,
+      "cap_min_arm": "nB",
+      "cap_max_pu": 1.4964519482049343,
+      "cap_max_time_ms": 50.88999999999988,
+      "cap_max_arm": "nA",
+      "out_of_range_request_arm_time_percent": 49.54542288023832,
+      "request_window_ms": [
+        0.5,
+        6
+      ],
+      "weighting": "left-held request weighted by native sample interval; denominator six arms times 5.5 ms"
+    },
+    {
+      "case": "Proposed_R3",
+      "cap_min_pu": 0.372275736506475,
+      "cap_min_time_ms": 88.8399999999998,
+      "cap_min_arm": "nB",
+      "cap_max_pu": 1.4963377872515156,
+      "cap_max_time_ms": 50.82999999999993,
+      "cap_max_arm": "nA",
+      "out_of_range_request_arm_time_percent": 49.70642141296611,
+      "request_window_ms": [
+        0.5,
+        6
+      ],
+      "weighting": "left-held request weighted by native sample interval; denominator six arms times 5.5 ms"
+    },
+    {
+      "case": "Proposed_R30",
+      "cap_min_pu": 0.368006112916175,
+      "cap_min_time_ms": 82.41999999999993,
+      "cap_min_arm": "nA",
+      "cap_max_pu": 1.5010794463365469,
+      "cap_max_time_ms": 50.80000000000018,
+      "cap_max_arm": "nA",
+      "out_of_range_request_arm_time_percent": 49.90905924396995,
+      "request_window_ms": [
+        0.5,
+        6
+      ],
+      "weighting": "left-held request weighted by native sample interval; denominator six arms times 5.5 ms"
+    },
+    {
+      "case": "VRFCL_matched_integer",
+      "cap_min_pu": 0.3652805239274188,
+      "cap_min_time_ms": 82.43,
+      "cap_min_arm": "nA",
+      "cap_max_pu": 1.5118114499431812,
+      "cap_max_time_ms": 50.80000000000018,
+      "cap_max_arm": "nA",
+      "out_of_range_request_arm_time_percent": 23.848484848483952,
+      "request_window_ms": [
+        0.5,
+        6
+      ],
+      "weighting": "left-held request weighted by native sample interval; denominator six arms times 5.5 ms"
+    }
+  ]
+}

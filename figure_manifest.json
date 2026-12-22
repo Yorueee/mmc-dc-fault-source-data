@@ -1,0 +1,57 @@
+[
+  {
+    "stem": "F01_Network_and_current_conventions",
+    "caption": "Figure 1. Equivalent two-terminal HB-MMC network and current conventions. (a) DC smoothing reactors, line impedance, fault-to-return connection and voltage measurement points. (b) Representative phase leg and arm-current directions. The AC voltage labels are line-to-line RMS values.",
+    "sha256": "b79ec404e00af94f7270d6ec847bbb84ef29956d76feeaa97fed394a8acaaf66"
+  },
+  {
+    "stem": "F02_Verified_control_structure",
+    "caption": "Figure 2. Implemented feedback and insertion-number generation. The current labels use the stored sensor convention. Corrections modify the normal voltage references before nearest-level rounding, clipping and capacitor-voltage sorting. Lcm and Rdm in the figure correspond to the common-mode virtual inductance and differential-mode virtual resistance defined in the text.",
+    "sha256": "c9af641fafb6519fb44b8df99a25c95d4faf04f9e1a0b855dbbb21272972ed54"
+  },
+  {
+    "stem": "F03_Control_timing",
+    "caption": "Figure 3. Intervention windows and breaker-command timing. The original and early-start VRFCL windows are included to define the comparisons. All times are relative to fault inception; the 6 ms marker denotes the breaker command rather than current extinction.",
+    "sha256": "85c7a9faac725dc3487b0df7b18975f1059e5d91692166f9a20f9e98b465f471"
+  },
+  {
+    "stem": "F10_Filtered_virtual_impedances",
+    "caption": "Figure 4. Analytical frequency characteristics of the filtered reference-channel impedances. Common-mode inductances of 0.2, 0.4 and 0.6 H are shown; the operating value is 0.4 H. The differential resistance is 30 \u03a9, and the filter time constant is 100 \u03bcs. The curves represent Equation (17), not the complete converter loop gain.",
+    "sha256": "abd79f7e8935e1692022f13548ebdfdcd68f7ae68fdd546c91359a47fd0e7842"
+  },
+  {
+    "stem": "F11_Differential_resistance_tuning",
+    "caption": "Figure 5. Differential-resistance comparison with fixed common-mode gain. (a) AC-current envelopes after differential-path enablement. (b) Six-arm current envelopes. (c) DC and arm peaks in the 0\u201330 ms window. The common-mode-only case and the evaluated 0.3, 3 and 30 \u03a9 settings are retained.",
+    "sha256": "71303ef27541e5bb5c97d1471317a5f2df5ac0542730b7ddd5adc8c67fdbdef5"
+  },
+  {
+    "stem": "F04_DC_current_and_MOV_energy",
+    "caption": "Figure 6. Sending-side DC current and CB12 MOV energy. (a) No added limiting control, 3 ms VRFCL and the proposed setting. (b) Recorded energy for no added limiting control and the proposed setting, evaluated through 30 ms. The VRFCL energy channel is absent from the comparator model, so no VRFCL energy curve is inferred.",
+    "sha256": "e355620e13c7b9c3b6336702d1405c8bf2ed2999dfb23723d4198386f505c1ce"
+  },
+  {
+    "stem": "F07_AC_arm_and_timing_comparison",
+    "caption": "Figure 7. AC and arm-current envelopes and comparator timing. (a) Maximum absolute current across the three AC phases. (b) Maximum absolute current across all six arms. (c) Arm envelopes for the proposed setting and VRFCL with unchanged D = 0.3 but different start times. Each envelope is a sample-wise maximum of the measured currents.",
+    "sha256": "04b42b3a838a67e3c93b671656ea3597c5c16064137f1515b8dac9329a9804f6"
+  },
+  {
+    "stem": "F08_Branch_ablation",
+    "caption": "Figure 8. Branch ablation under common physical conditions. (a) DC current. (b) Three-phase AC envelope. (c) Six-arm envelope. CM only uses Lv = 0.2 H and Rv = 0; DM only uses Lv = 0 and Rv = 30 \u03a9; the complete setting uses both nonzero gains. The adverse AC response of DM-only control is retained.",
+    "sha256": "7f6753fcdc8c87a951034d5ae618722e2b506ef9a795c21d01288e6075734450"
+  },
+  {
+    "stem": "F12_Aligned_comparison_and_time_resolution",
+    "caption": "Figure 9. Aligned-start comparison, peak-component decomposition and time-resolution check. (a,b) DC current and six-arm envelope with a common-path start of 0.5 ms. The close-target VRFCL uses D = 0.68. (c) Common and signed half-AC contributions at each case's worst arm and actual peak time. (d) Proposed arm envelopes at the original and finer electrical time resolutions.",
+    "sha256": "5c614f9e979f9a8bce8f84693806add84e840738a9deeb001cebf293e3e0c41a"
+  },
+  {
+    "stem": "F05_Voltage_nodes_and_recovery",
+    "caption": "Figure 10. Converter-terminal voltage Vc and line-side voltage Vl during fault clearing and recovery. (a,b) Early responses. (c,d) Responses through 250 ms. All voltages use a 320 kV base and are reported at their labeled measurement locations.",
+    "sha256": "8cd338ac574c42f78b0f731526e4049005ee581dd445b059b4af32ab57303293"
+  },
+  {
+    "stem": "F09_NLM_constraints_and_capacitors",
+    "caption": "Figure 11. Insertion-number requests, reconstructed clipped commands and capacitor-voltage extrema. (a,b) Upper- and lower-arm requests before clipping for all phases. (c) Minimum and maximum clipped commands across six arms. (d) Measured minimum and maximum voltages across all 600 sending-side submodule capacitors. The insertion limits are zero and 100, and capacitor voltages use a 3.2 kV base.",
+    "sha256": "3193c6fbd9711911cbf043e58788f71b5f35a5e24d468894bc861e75e350097f"
+  }
+]

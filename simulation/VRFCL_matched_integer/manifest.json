@@ -1,0 +1,36 @@
+{
+  "caseLabel": "VRFCL_matched_integer",
+  "source": "models/HB_BTB_new2023B0x20140x20140x80010x5E080x6539.slx",
+  "version": "9.13.0.2049777 (R2022b)",
+  "stopTime": 2.25,
+  "overrides": {
+    "gateStart": 2.0005,
+    "D": 0.68
+  },
+  "signals": {
+    "Idc": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/From4",
+    "Iabc1": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/From33",
+    "IpA": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From12",
+    "InA": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From13",
+    "IpB": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From14",
+    "InB": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From18",
+    "IpC": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From19",
+    "InC": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From22",
+    "WF_Np": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From34",
+    "WF_Nn": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/送端MMC/From35",
+    "V_converter": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/Voltage Measurement1",
+    "V_line": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/Voltage Measurement",
+    "I_dc": "HB_BTB_new2023B0x20140x20140x80010x5E080x6539/Current Measurement"
+  },
+  "elapsedSeconds": 63.0446077,
+  "initFcn": "%% 清除\nclear; clc;\nsample_time=1.5e-5;\nTs_Control=3e-5;\nTs_Power=1e-5;\n%% 系统参数\nUdc=320e3;      % 直流侧电压(Up+Down)\nUvN=166e3;      % 交流系统线电压有效值\nUj=UvN*sqrt(2)/sqrt(3);     % 交流侧系统相电压峰值\nP=320e6;\n\nN=100; % 子模块数\nN_HB=N;\nN_FB=N/2;\n\nCsm=(10000/200)*1e-6;\ncap=Csm;\ncap1=cap*1*N;\nUcap0=Udc/N;\nc_u=Ucap0;\n\n%% 交流系统等效阻抗\nLsys=1e-3; \nRsys=0;  \nW=2*pi*50;\n%% 变压器电抗电阻\n%Lt=0.025; \n%Rt=1e-4;  \n\n%% 桥臂电抗电阻\nLa=0.060;\nRa=1;  \nLeq=La/2+Lsys;\n%% 锁相环PI参数\nkp_pll=10;\nki_pll=100;\nkp_pll=180;\nki_pll=3200;\n%% 一阶低通滤波器时间常数(截止频率约为800 Hz)\ntf=0.0002;\n%% 电流内环PI参数\nkp_c=50;    %La/time;\nki_c=2000;  %Ra/time;  \n%% 环流环PI参数\nkp_cir=100;     \nki_cir=4000;   \n%% 功率环PI参数\nkp_p=0.0002/1000;     \nki_p=1/1000; \n%% 直流电压环PI参数\nkp_Udc=0.08;\nki_Udc=1;",
+  "solver": "VariableStepAuto",
+  "fixedStep": "auto",
+  "capExpression": "cap1",
+  "capValue": 0.004999999999999999,
+  "moduleCount": 100,
+  "R_line": 1,
+  "L_line": 0.082,
+  "R_fault": 0.1,
+  "Vcap0": 3200
+}

@@ -1,0 +1,8 @@
+__pycache__/
+.pythonlib/
+*.slxc
+/slprj/
+/simulation/*/slprj/
+/simulation/*/*.mat
+/simulation/*/*.slx
+/simulation/*.txt
